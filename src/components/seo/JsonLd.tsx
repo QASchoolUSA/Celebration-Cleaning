@@ -78,7 +78,7 @@ export function OrganizationJsonLd() {
                 inLanguage: "en-US",
             },
             {
-                "@type": "ProfessionalService",
+                "@type": ["ProfessionalService", "LocalBusiness"],
                 "@id": `${SITE_URL}/#professionalservice`,
                 name: "Celebration Cleaning",
                 url: SITE_URL,

@@ -29,7 +29,7 @@ export async function Hero() {
                         </p>
 
                         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05]">
-                            Celebration Cleaning
+                            Home &amp; Commercial Cleaning Across Florida
                         </h1>
 
                         <p className="text-xl text-white/85 max-w-xl leading-relaxed">
